@@ -1,0 +1,92 @@
+{
+  "n_rows": 199566,
+  "test_rows": 60573,
+  "auc_vs_system_fault": {
+    "roc_auc": 0.46183879128746996,
+    "pr_auc": 0.005165080178445337
+  },
+  "auc_vs_composite": {
+    "roc_auc": 0.8900891433491304,
+    "pr_auc": 0.46480450118691724
+  },
+  "hybrid_vs_composite": {
+    "precision": 0.6770186335403726,
+    "recall": 1.0,
+    "f1": 0.8074074074074075,
+    "n_flagged": 2898
+  },
+  "ml_only_vs_composite": {
+    "precision": 0.5741583257506825,
+    "recall": 0.6432212028542303,
+    "f1": 0.6067307692307692,
+    "n_flagged": 2198
+  },
+  "hybrid_recall_on_system_fault": 1.0,
+  "tuned_ml_threshold_test": 0.5513985114846987,
+  "final_ml_threshold": 0.551603532623122,
+  "subtype_recall": [
+    {
+      "subtype": "system_fault",
+      "n": 353,
+      "caught": 2,
+      "recall": 0.0056657223796034
+    },
+    {
+      "subtype": "negative_power",
+      "n": 340,
+      "caught": 340,
+      "recall": 1.0
+    },
+    {
+      "subtype": "zero_current",
+      "n": 378,
+      "caught": 256,
+      "recall": 0.6772486772486772
+    },
+    {
+      "subtype": "voltage_out_of_range",
+      "n": 690,
+      "caught": 644,
+      "recall": 0.9333333333333333
+    },
+    {
+      "subtype": "temperature_out_of_range",
+      "n": 201,
+      "caught": 20,
+      "recall": 0.09950248756218906
+    },
+    {
+      "subtype": "metering_inconsistency",
+      "n": 1408,
+      "caught": 1240,
+      "recall": 0.8806818181818182
+    }
+  ],
+  "model_comparison": [
+    {
+      "model": "OneClassSVM",
+      "roc_auc": 0.9079157522121308,
+      "pr_auc": 0.7440337420252779
+    },
+    {
+      "model": "IsolationForest",
+      "roc_auc": 0.8998762048177107,
+      "pr_auc": 0.6798778653139173
+    },
+    {
+      "model": "PCA_recon_error",
+      "roc_auc": 0.8987863640630231,
+      "pr_auc": 0.6687608347266978
+    },
+    {
+      "model": "EllipticEnvelope",
+      "roc_auc": 0.9020636171126443,
+      "pr_auc": 0.5003827794515411
+    },
+    {
+      "model": "LocalOutlierFactor",
+      "roc_auc": 0.4477765260688089,
+      "pr_auc": 0.0579169432121624
+    }
+  ]
+}

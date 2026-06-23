@@ -1,0 +1,23 @@
+# ---- Data ----------------------------------------------------------------
+# Raw telemetry is supplied separately and must not be committed.
+charging_logs.csv
+data/*.csv
+*.parquet
+
+# Inference inputs/outputs produced by predict.py
+predictions.csv
+sample_input.csv
+
+# ---- Python --------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---- Tooling -------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
